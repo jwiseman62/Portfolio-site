@@ -10,7 +10,7 @@ export const profile = {
   email: 'jefferson.b.wiseman@gmail.com',
   github: 'https://github.com/jwiseman62',
   linkedin: 'https://www.linkedin.com/in/jefferson-wiseman-718332155/',
-  resume: '/public/Jefferson_Wiseman_Job_Resume.pdf', // put the PDF at public/resume.pdf
+  resume: 'Jefferson_Wiseman_Job_Resume.pdf', // put the PDF at public/resume.pdf
 }
 
 export const skills = {
