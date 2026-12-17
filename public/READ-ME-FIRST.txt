@@ -1,0 +1,8 @@
+Put your resume here as resume.pdf, and project screenshots in the projects folder.
+
+Anything in this public folder is served from the root of the site, so:
+
+  public/resume.pdf              is linked as  /resume.pdf
+  public/projects/tech-help.webp is linked as  /projects/tech-help.webp
+
+The links to these live in src/data/site.js. Delete this file once you add yours.
