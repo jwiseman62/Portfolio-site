@@ -37,7 +37,7 @@ function Contact() {
         <p className="eyebrow">Contact</p>
         <h2 className="section-title mt-3">Let's work together</h2>
         <p className="mt-4 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
-          I'm open to front-end roles and freelance work. Email is the fastest way to
+          I'm open to junior developer roles and freelance work. Email is the fastest way to
           reach me, and I reply within a day.
         </p>
 

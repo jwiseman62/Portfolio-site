@@ -15,7 +15,9 @@ function About() {
             <p>
               Most of my recent work is on the web. I build with React and write my own CSS, and I pay attention to the things people notice indirectly. 
               Pages that load fast, layouts that hold up on a phone, and interfaces that still work with a keyboard.
-              My degree also covered project management and Agile Scrum, and I used it on this site.
+              My degree also covered project management and Agile Scrum, and I used it on this
+              site, planning it as four one-week sprints on a Kanban board and shipping a
+              working section at the end of each.
             </p>
             <p>
               I'm looking for a junior developer role where I can learn from code review and ship features that people actually use.
