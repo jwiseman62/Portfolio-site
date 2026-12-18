@@ -15,7 +15,7 @@ export const profile = {
 
 export const skills = {
   Languages: ['JavaScript', 'Python', 'C++', 'C#', 'Java', 'HTML', 'CSS'],
-  'Frameworks & Tools': ['React', 'Tailwind CSS', 'FASTAPI', 'POSTGRES', 'Vite', 'Git', 'GitHub', 'VS Code'],
+  'Frameworks & Tools': ['React', 'Tailwind CSS', 'FastAPI', 'PostgreSQL', 'Vite', 'Git', 'GitHub', 'VS Code'],
   Practices: ['Agile Scrum', 'Project management', 'System design'],
 }
 
@@ -25,9 +25,9 @@ export const projects = [
     id: 1,
     title: 'Tech Help',
     summary:
-      'Tech Help is a site that walks non-technical users through common computer problems — printer setup, slow boots, password resets — using step-by-step guides with screenshots. I built the guide search with a fuzzy-match index so people find the right article even when they describe the problem in their own words.',
-    tech: ['React', 'Tailwind CSS', 'Vite'],
-    image: 'projects/Screenshot 2026-12-17 at 3.35.23 PM.png', // e.g. '/projects/tech-help.webp' with the file in public/projects/
+      'An IT ticketing platform for small businesses and enterprise support teams. Users file a ticket through a guided intake survey, then work the issue with a technician in a built-in messenger thread instead of a back-and-forth email chain.',
+    tech: ['React', 'Tailwind CSS', 'FastAPI', 'PostgreSQL'],
+    image: 'projects/Screenshot 2026-12-17 at 3.35.23 PM.png',
     liveUrl: 'https://ticket-app-xi-nine.vercel.app/',
     repoUrl: 'https://github.com/jwiseman62/ticket_app',
   },
