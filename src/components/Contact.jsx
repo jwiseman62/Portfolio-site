@@ -17,7 +17,7 @@ const CARDS = [
   },
   {
     label: 'LinkedIn',
-    value: profile.linkedin.replace(/^https?:\/\/(www\.)?/, ''),
+    value: 'linkedin.com/in/jefferson-wiseman',
     href: profile.linkedin,
     icon: (
       <>
@@ -43,7 +43,7 @@ function Contact() {
 
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {CARDS.map((card) => (
-            <li key={card.label}>
+            <li key={card.label} className="min-w-0">
               <a
                 href={card.href}
                 target={card.href.startsWith('http') ? '_blank' : undefined}
